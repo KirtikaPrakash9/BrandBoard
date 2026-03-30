@@ -16,7 +16,7 @@ BrandBoard is a full-stack web application that instantly generates complete bra
 ## Tech Stack
 
 **Frontend**
-- Next.js 14 (App Router, TypeScript)
+- Next.js 16 (App Router, TypeScript)
 - Tailwind CSS
 - Framer Motion
 - Zustand (state management)
