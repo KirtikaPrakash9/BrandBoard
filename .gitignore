@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+.next/
+__pycache__/
+*.pyc
+.env
+.env.local
+venv/
+env/
+
+# Build outputs
+dist/
+build/
+out/
+
+# Uploads
+backend/uploads/
+
+# OS
+.DS_Store
